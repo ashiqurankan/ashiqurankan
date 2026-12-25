@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 84" role="img" aria-label="Portfolio">
+<style>.n{transform-box:fill-box;transform-origin:center;animation:n 5s 1.0499999999999998s ease-in-out infinite}@keyframes n{0%,16%,100%{transform:none}5%{transform:rotate(-12deg) scale(1.15)}10%{transform:rotate(10deg) scale(1.1)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="card"><rect width="280" height="84" rx="20"/></clipPath></defs>
+<g clip-path="url(#card)" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif"><rect width="280" height="84" rx="20" fill="#f59ac0"/><g class="n"><path d="M34 34h32v24H34zM43 34v-7h14v7" fill="none" stroke="#0f3d33" stroke-width="4" stroke-linejoin="round"/></g><text x="88" y="53" font-size="32" font-weight="600" fill="#0f3d33">Portfolio</text></g></svg>
