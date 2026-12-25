@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 84" role="img" aria-label="Website">
-<style>.u{transform-box:fill-box;transform-origin:left;animation:u 6s 1.0s ease-in-out infinite both}@keyframes u{0%{transform:scaleX(0)}25%,75%{transform:none}100%{transform:scaleX(0)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<defs><clipPath id="card"><rect width="280" height="84" rx="10"/></clipPath><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#171b21"/></pattern></defs>
-<g clip-path="url(#card)" font-family="Inter,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif"><rect width="280" height="84" fill="#0c0e11"/><g fill="none" stroke="#eceff2" stroke-width="3"><circle cx="48" cy="42" r="15"/><ellipse cx="48" cy="42" rx="6" ry="15"/><path d="M33 42H63"/></g><text x="84" y="52" font-size="29" font-weight="600" fill="#eceff2">Website</text><rect class="u" y="79" width="280" height="5" fill="#ff6b3d"/></g><rect x="1" y="1" width="278" height="82" rx="9" fill="none" stroke="#2a3038" stroke-width="2"/></svg>
